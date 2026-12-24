@@ -1,6 +1,6 @@
 # Lab 16 Git : Déploiement d'une Application Spring Boot sur Kubernetes
 
-Dépôt : `https://github.com/lahsainiyassine/lab16-git`
+
 
 Application Spring Boot (`/` & `/owners` + Actuator `/actuator/health`) avec `Dockerfile`, manifests `k8s/deployment.yaml` (`replicas: 2`) et `k8s/service.yaml` (`LoadBalancer`), validation `kubectl --dry-run=client`, mise à l'échelle et rollback.
 
